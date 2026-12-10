@@ -16,8 +16,6 @@ jobs:
 
       BRIDGE_NETWORK_SSL_TRUSTALL: "true"
 
-      BRIDGE_COVERITY_LOCAL: "true"
-
       BRIDGE_COVERITY_BUILD_COMMAND: "mvn clean package -DskipTests"
       BRIDGE_COVERITY_CLEAN_COMMAND: "mvn clean"
 
