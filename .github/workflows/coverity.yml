@@ -55,5 +55,5 @@ jobs:
           $RUNNER_TEMP/bridge-cli-bundle-linux64/bridge-cli \
             --stage connect \
             --diagnostics \
-            coverity.connect.project.name="Demo 3" \
-            coverity.connect.stream.name="Demo 3-main"
+            coverity.connect.project.name="Demo 3-10/12" \
+            coverity.connect.stream.name="Demo 3-main-10/12"
